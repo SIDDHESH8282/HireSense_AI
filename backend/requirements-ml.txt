@@ -1,0 +1,5 @@
+# Optional heavyweight ML/NLP packages.
+# HireSense AI runs fully with TF-IDF cosine similarity and deterministic NLP
+# when these packages are not installed or the model cannot be downloaded.
+sentence-transformers>=3.0.0,<4.0.0
+spacy>=3.7.0,<4.0.0
